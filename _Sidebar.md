@@ -1,4 +1,4 @@
 # [Mapistry](Home)
 
 - [Requirements](Requirements)
-  - [World Generation](Requirements\: World Generation)
+  - [World Generation](World Generation)
