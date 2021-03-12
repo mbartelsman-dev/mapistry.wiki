@@ -1,6 +1,4 @@
-# Requirements
-
-## Overview
+# Overview
 
 Note: World in this context is used to refer to the region of interest being mapped.
 
